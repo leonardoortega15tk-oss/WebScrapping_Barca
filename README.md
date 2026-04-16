@@ -1,3 +1,4 @@
+# Autor: Leonardo Ortega
 # 🔵🔴 Monitor de Entradas – FC Barcelona
 
 Detecta automáticamente cuando las entradas Basic vuelven a estar disponibles y te manda un email.
